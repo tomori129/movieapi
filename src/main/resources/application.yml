@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/moviedb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  h2:
+    console:
+      enabled: true
+
+# 删除包含API密钥的行
+#  ai:
+#    openai:
+#      api-key: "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"
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
