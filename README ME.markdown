@@ -33,5 +33,26 @@ NEW_FILE_CODE
 ### 后端
 
 1. 确保已安装Java 8+和Maven
-2. 在项目根目录下运行：
+2. 在项目根目录下运行： mvn spring-boot:run
+3. 后端服务将在 `http://localhost:8081` 启动（如果使用8081端口）
+
+### 前端
+
+1. 确保已安装Node.js和npm
+2. 安装依赖：npm install
+3. 启动开发服务器：npm run dev
+4. 前端将在 `http://localhost:5173` 启动
+
+## 测试账户
+
+- 用户名: testuser
+- 密码: password123
+
+## API文档
+
+访问 `http://localhost:8081/swagger-ui.html` 查看API文档
+
+## 许可证
+
+MIT License
    
